@@ -1,0 +1,21 @@
+{
+	"appId": "com.edappadiexpress.app",
+	"appName": "EDAPPADI EXPRESS",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"cleartext": false
+	},
+	"android": {
+		"backgroundColor": "#15803D",
+		"allowMixedContent": false,
+		"captureInput": true
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 1800,
+			"backgroundColor": "#15803D",
+			"showSpinner": false
+		}
+	}
+}

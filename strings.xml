@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EDAPPADI EXPRESS</string>
+    <string name="title_activity_main">EDAPPADI EXPRESS</string>
+    <string name="package_name">com.edappadiexpress.app</string>
+    <string name="custom_url_scheme">com.edappadiexpress.app</string>
+</resources>

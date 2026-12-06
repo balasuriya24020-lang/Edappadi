@@ -1,0 +1,6 @@
+{
+  "name": "EDAPPADI EXPRESS",
+  "description": "உங்கள் ஊர், உங்கள் சேவை! Multi-town online grocery, food, and essentials shopping and delivery platform for Edappadi, Poolampatti, Sankagiri, Konganapuram, and Jalakandapuram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
